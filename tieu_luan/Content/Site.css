@@ -1,0 +1,61 @@
+﻿body {
+    background-color: #fdf8f5;
+    color: #F7CFB4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-milktea {
+    background-color: #6f4e37;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+    .navbar-milktea .navbar-brand, .navbar-milktea .nav-link {
+        color: #fff !important;
+    }
+
+.btn-milktea {
+    background-color: #8b5a2b;
+    color: #fff;
+    border: none;
+}
+
+    .btn-milktea:hover {
+        background-color: #D1D1C0;
+        color: #fff;
+    }
+
+.btn-outline-milktea {
+    border: 1px solid #8b5a2b;
+    color: #8b5a2b;
+}
+
+    .btn-outline-milktea:hover {
+        background-color: #8b5a2b;
+        color: #fff;
+    }
+
+.card-milktea {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(111, 78, 55, 0.08);
+    background-color: #ffffff;
+    transition: transform 0.2s ease;
+}
+
+.price-tag {
+    color: #d9534f;
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+footer {
+    margin-top: auto;
+    background-color: #f3e9e1;
+    color: #6f4e37;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
